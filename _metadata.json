@@ -1,0 +1,46 @@
+{
+  "hash": "5e90e633",
+  "configHash": "2806e025",
+  "lockfileHash": "6e38749b",
+  "browserHash": "851d7cd7",
+  "optimized": {
+    "react": {
+      "src": "../../react/index.js",
+      "file": "react.js",
+      "fileHash": "f1dd27b2",
+      "needsInterop": true
+    },
+    "react-dom": {
+      "src": "../../react-dom/index.js",
+      "file": "react-dom.js",
+      "fileHash": "9a99f2e6",
+      "needsInterop": true
+    },
+    "react/jsx-dev-runtime": {
+      "src": "../../react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "5da3efab",
+      "needsInterop": true
+    },
+    "react/jsx-runtime": {
+      "src": "../../react/jsx-runtime.js",
+      "file": "react_jsx-runtime.js",
+      "fileHash": "ea0a1d40",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "174b93cf",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-MUMJA5GV": {
+      "file": "chunk-MUMJA5GV.js"
+    },
+    "chunk-E7O7WYRO": {
+      "file": "chunk-E7O7WYRO.js"
+    }
+  }
+}
